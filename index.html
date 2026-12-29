@@ -5,18 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Top five esports games | Split Five</title>
+    <title>Home | Split Five</title>
 
     <link rel="stylesheet" href="style.css">
-    <script defer src="motion.js"></script>
+    <script defer src="games.js"></script>
+    <script defer src="database.js"></script>
+    <script defer src="site.js"></script>
 </head>
 
-<body style="--accent: #bbfa49">
+<body data-page="index" style="--accent: #bbfa49">
 
     <header>
         <a class="brand" href="index.html"><b>///</b> SPLIT FIVE</a>
 
-        <a href="index.html#list">Game rankings &darr;</a>
+        <nav aria-label="Main navigation">
+            <a data-page="index" href="index.html">Home</a>
+            <a data-page="about" href="about.html">About</a>
+            <a data-page="services" href="services.html">Our Services</a>
+            <a data-page="blogs" href="blogs.html">Blogs</a>
+            <a data-page="contact" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="account"><a data-page="login" href="login.html">Login</a>
+            <a data-page="signup" href="signup.html">Sign up</a></div>
     </header>
 
     <main>
@@ -35,6 +46,8 @@
                 <canvas width="800" height="800"></canvas>
             </div>
         </section>
+
+        <script defer src="motion.js"></script>
 
         <nav id="list">
             <span>01 &mdash; 05</span>
@@ -55,11 +68,11 @@
                 <p>Two teams of champions compete for gold, territory and a path to the enemy Nexus. A single dragon can draw all ten players into a fight.</p>
 
                 <div class="track">
-                    <div style="width: 100.0%"></div>
+                    <div style="width: 100.00%"></div>
                 </div>
 
                 <div class="actions">
-                    <a href="league.html">Read guide &rarr;</a>
+                    <a data-page="league" href="league.html">Read guide &rarr;</a>
 
                     <a href="https://www.leagueoflegends.com/en-us/" target="_blank" rel="noopener">
                         Official website &nearr;
@@ -87,7 +100,7 @@
                 </div>
 
                 <div class="actions">
-                    <a href="cs2.html">Read guide &rarr;</a>
+                    <a data-page="cs2" href="cs2.html">Read guide &rarr;</a>
 
                     <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener">
                         Official website &nearr;
@@ -115,7 +128,7 @@
                 </div>
 
                 <div class="actions">
-                    <a href="mobile.html">Read guide &rarr;</a>
+                    <a data-page="mobile" href="mobile.html">Read guide &rarr;</a>
 
                     <a href="https://www.mobilelegends.com/" target="_blank" rel="noopener">
                         Official website &nearr;
@@ -143,7 +156,7 @@
                 </div>
 
                 <div class="actions">
-                    <a href="dota.html">Read guide &rarr;</a>
+                    <a data-page="dota" href="dota.html">Read guide &rarr;</a>
 
                     <a href="https://www.dota2.com/home" target="_blank" rel="noopener">
                         Official website &nearr;
@@ -171,7 +184,7 @@
                 </div>
 
                 <div class="actions">
-                    <a href="valorant.html">Read guide &rarr;</a>
+                    <a data-page="valorant" href="valorant.html">Read guide &rarr;</a>
 
                     <a href="https://playvalorant.com/en-us/" target="_blank" rel="noopener">
                         Official website &nearr;
@@ -191,6 +204,22 @@
         <a href="https://escharts.com/news/top-esports-games-2025">
             Source &middot; Esports Charts &nearr;
         </a>
+        <div class="social">
+            <a href="https://www.youtube.com/@lolesports" aria-label="LoL Esports on YouTube" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="4"/><path fill="#111" d="M10 8v8l6-4z"/></svg>
+                YouTube
+            </a>
+
+            <a href="https://www.twitch.tv/valorant" aria-label="Valorant on Twitch" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M3 1h20v14l-6 5h-5l-4 4v-4H1V6zm3 2v14h4v3l3-3h4l4-4V3zm5 4h2v6h-2zm5 0h2v6h-2z" fill-rule="evenodd"/></svg>
+                Twitch
+            </a>
+
+            <a href="https://www.instagram.com/lolesports/" aria-label="LoL Esports on Instagram" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r="1"/></svg>
+                Instagram
+            </a>
+        </div>
     </footer>
 
 </body>

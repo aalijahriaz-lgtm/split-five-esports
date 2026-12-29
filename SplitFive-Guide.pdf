@@ -1,206 +1,300 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 6 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 4 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.leagueoflegends.com/en-us/)
->> /Border [ 0 0 0 ] /Rect [ 195 527 550 546 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.counter-strike.net/cs2)
->> /Border [ 0 0 0 ] /Rect [ 195 477 550 496 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [188 241 560 256] /Border [0 0 0] /A << /S /URI /URI (https://legendary-tanuki-ee9118.netlify.app/) >> >> << /Type /Annot /Subtype /Link /Rect [188 201 560 216] /Border [0 0 0] /A << /S /URI /URI (https://github.com/aalijahriaz-lgtm/split-five-esports) >> >>] >>
 endobj
 6 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.mobilelegends.com/)
->> /Border [ 0 0 0 ] /Rect [ 195 427 550 446 ] /Subtype /Link /Type /Annot
->>
+<< /Length 2812 >>
+stream
+0.05 0.08 0.13 rg 0 701 595 141 re f
+0.73 0.98 0.29 rg BT /F1 11 Tf 36 801 Td (///   SPLIT FIVE      /      01   /   PROJECT OVERVIEW) Tj ET
+1 1 1 rg BT /F1 28 Tf 36 744 Td (The esports blog) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 36 26 Td (SEMESTER PROJECT     /     HTML    CSS    JAVASCRIPT) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 515 26 Td (01 / 06) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 665 Td (Purpose) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 665 Td (Split Five helps new esports fans choose a game and understand a) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 651 Td (match. The ranking compares tournament hours watched in 2025, not) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 637 Td (the number of players.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 597 Td (Home) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 597 Td (index.html shows the animated trophy and five cards. Each bar) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 583 Td (compares a game's hours with the leader. Click a title to open the) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 569 Td (guide or Official website to visit its publisher.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 529 Td (About) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 529 Td (about.html explains the ranking method. Export games as JSON) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 515 Td (downloads the public game records only.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 475 Td (Our Services) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 475 Td (services.html links to game comparisons, strategy guides and the) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 461 Td (suggestion form.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 421 Td (Blogs) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 421 Td (blogs.html filters guides as you type. Each of the five articles) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 407 Td (explains the goal, player roles and a tactical example.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 367 Td (Contact) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 367 Td (contact.html saves the visitor's name, email, message and time) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 353 Td (locally. It does not deliver email.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 313 Td (Account pages) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 313 Td (signup.html and login.html give the project 12 interlinked pages in) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 299 Td (total. The header switches to the reader's name and Logout after) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 285 Td (sign-in.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 245 Td (Live site) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 245 Td (https://legendary-tanuki-ee9118.netlify.app/) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 205 Td (GitHub) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 205 Td (https://github.com/aalijahriaz-lgtm/split-five-esports) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.dota2.com/home)
->> /Border [ 0 0 0 ] /Rect [ 195 377 550 396 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 8 0 R /Annots [] >>
 endobj
 8 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://playvalorant.com/en-us/)
->> /Border [ 0 0 0 ] /Rect [ 195 327 550 346 ] /Subtype /Link /Type /Annot
->>
+<< /Length 3317 >>
+stream
+0.05 0.08 0.13 rg 0 701 595 141 re f
+0.73 0.98 0.29 rg BT /F1 11 Tf 36 801 Td (///   SPLIT FIVE      /      02   /   PAGE STRUCTURE) Tj ET
+1 1 1 rg BT /F1 28 Tf 36 744 Td (HTML tag reference) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 36 26 Td (SEMESTER PROJECT     /     HTML    CSS    JAVASCRIPT) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 515 26 Td (02 / 06) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 665 Td (<!DOCTYPE html>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 665 Td (Declares modern HTML. The html element identifies English as the) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 651 Td (document language.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 615 Td (<head> <title>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 615 Td (Store page settings and name each browser tab.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 579 Td (<meta>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 579 Td (Sets UTF-8 encoding and adjusts the layout viewport for phones.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 543 Td (<link> <script>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 543 Td (Load style.css and JavaScript. The defer attribute waits for HTML) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 529 Td (parsing before the scripts run.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 493 Td (<body> <main>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 493 Td (Wrap the visible page and identify its main content. A data-page) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 479 Td (attribute tells JavaScript which page is open.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 443 Td (<header> <nav>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 443 Td (Hold the Split Five logo and links to the five main sections.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 407 Td (<section> <article>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 407 Td (Group a topic or an independent ranking card or guide.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 371 Td (<a> <footer> <svg>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 371 Td (Links navigate to pages. The footer includes the data source and) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 357 Td (scalable YouTube, Twitch and Instagram icons.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 321 Td (<h1> <h2> <p>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 321 Td (Identify the page title, headings and paragraphs.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 285 Td (<div> <span>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 285 Td (Group block and inline content for layout and styling.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 249 Td (<b> <strong> <small>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 249 Td (Style the logo, emphasize ranks and display secondary details.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 213 Td (<br> <blockquote>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 213 Td (Break the headline into lines and highlight the opening observation.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 177 Td (<canvas>) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 177 Td (Provides the drawing surface for the interactive trophy.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 141 Td (Forms) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 141 Td (form, label, input, textarea and button collect data. required,) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 127 Td (minlength and maxlength constrain the input. A status paragraph) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 113 Td (reports the result.) Tj ET
+endstream
 endobj
 9 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://escharts.com/news/top-esports-games-2025)
->> /Border [ 0 0 0 ] /Rect [ 195 279 560 297 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 10 0 R /Annots [] >>
 endobj
 10 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/aalijahriaz-lgtm/split-five-esports)
->> /Border [ 0 0 0 ] /Rect [ 195 245 560 263 ] /Subtype /Link /Type /Annot
->>
+<< /Length 3155 >>
+stream
+0.05 0.08 0.13 rg 0 701 595 141 re f
+0.73 0.98 0.29 rg BT /F1 11 Tf 36 801 Td (///   SPLIT FIVE      /      03   /   CSS AND JAVASCRIPT) Tj ET
+1 1 1 rg BT /F1 28 Tf 36 744 Td (Design and interaction) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 36 26 Td (SEMESTER PROJECT     /     HTML    CSS    JAVASCRIPT) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 515 26 Td (03 / 06) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 665 Td (style.css) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 665 Td (A dark background, bright accent colors and large italic headings) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 651 Td (give the pages a shared identity. The --accent variable changes with) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 637 Td (the selected game.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 597 Td (CSS Grid) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 597 Td (The hero splits text and trophy into two columns. Cards use three) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 583 Td (areas for rank, content and arrow.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 543 Td (Flexbox) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 543 Td (Navigation, footer and action links wrap when space runs out. A) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 529 Td (media query stacks the cards and hero at 740 pixels or less.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 489 Td (3D transitions) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 489 Td (Perspective gives depth to the entrance animation. Moving a mouse) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 475 Td (over a card changes rotateX and rotateY. translateZ raises the) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 461 Td (number and arrow. Leaving the card resets the effect.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 421 Td (motion.js) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 421 Td (The trophy consists of rings. point\(\) projects each vertex onto a 2D) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 407 Td (canvas. draw\(\) sorts faces by depth and draws highlights.) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 393 Td (requestAnimationFrame schedules the next frame.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 353 Td (Reduced motion) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 353 Td (When reduced motion is requested on load, the trophy is still and) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 339 Td (the pointer tilt is skipped. CSS also removes the animated page) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 325 Td (entrance.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 285 Td (site.js) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 285 Td (Marks the active navigation item, handles forms, updates the account) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 271 Td (area and controls export. The Blogs search compares lowercase text) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 257 Td (and hides cards that do not match.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 217 Td (Try it) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 217 Td (Search for Valorant in Blogs, open the guide, then follow Next. The) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 203 Td (list wraps to League of Legends. Clear the search to restore all) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 189 Td (five cards.) Tj ET
+endstream
 endobj
 11 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R ] /Contents 19 0 R /MediaBox [ 0 0 595 842 ] /Parent 18 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 12 0 R /Annots [] >>
 endobj
 12 0 obj
-<<
-/Contents 20 0 R /MediaBox [ 0 0 595 842 ] /Parent 18 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 3268 >>
+stream
+0.05 0.08 0.13 rg 0 701 595 141 re f
+0.73 0.98 0.29 rg BT /F1 11 Tf 36 801 Td (///   SPLIT FIVE      /      04   /   INDEXEDDB) Tj ET
+1 1 1 rg BT /F1 28 Tf 36 744 Td (The browser database) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 36 26 Td (SEMESTER PROJECT     /     HTML    CSS    JAVASCRIPT) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 515 26 Td (04 / 06) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 665 Td (Storage model) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 665 Td (database.js opens SplitFiveSemester, version 1. IndexedDB stores) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 651 Td (JavaScript records in the current browser. Each site origin has its) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 637 Td (own database. No Java, Python or SQL server is required.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 597 Td (games) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 597 Td (Primary key: rank. Each game includes slug, title, hours, genre,) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 583 Td (studio, event, hook, rules, roles, play, color, official and) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 569 Td (description.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 529 Td (users) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 529 Td (Primary key: email. A record contains the display name, normalized) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 515 Td (email, random salt and password hash. Duplicate emails are rejected) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 501 Td (by the unique key.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 461 Td (messages) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 461 Td (Primary key: auto-generated id. Each contact record stores name,) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 447 Td (email, message and createdAt. The timestamp uses ISO format.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 407 Td (database.json) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 407 Td (Clean submission data with five game records and empty users and) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 393 Td (messages arrays. games.js supplies equivalent game data when the) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 379 Td (browser first creates the database.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 339 Td (Reading and writing) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 339 Td (get reads one record. getAll reads all records in a store. add) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 325 Td (inserts a new record. The code waits for transaction completion) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 311 Td (before reporting success.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 271 Td (Export) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 271 Td (Use About to download games.json. Account and contact details are) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 257 Td (excluded. Articles are already written into the HTML, so changing) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 243 Td (IndexedDB alone does not rewrite them.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 203 Td (How to inspect) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 203 Td (Open the site in Chrome and press F12. Choose Application, then) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 189 Td (IndexedDB, then SplitFiveSemester. Select a store and refresh its) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 175 Td (contents after adding a record.) Tj ET
+endstream
 endobj
 13 0 obj
-<<
-/Contents 21 0 R /MediaBox [ 0 0 595 842 ] /Parent 18 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 14 0 R /Annots [] >>
 endobj
 14 0 obj
-<<
-/Contents 22 0 R /MediaBox [ 0 0 595 842 ] /Parent 18 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 3247 >>
+stream
+0.05 0.08 0.13 rg 0 701 595 141 re f
+0.73 0.98 0.29 rg BT /F1 11 Tf 36 801 Td (///   SPLIT FIVE      /      05   /   PRESENTATION CHECKLIST) Tj ET
+1 1 1 rg BT /F1 28 Tf 36 744 Td (Login and demonstration) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 36 26 Td (SEMESTER PROJECT     /     HTML    CSS    JAVASCRIPT) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 515 26 Td (05 / 06) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 665 Td (1   Start) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 665 Td (Open the live website or extract the source files and launch) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 651 Td (index.html with VS Code Live Server. Keep the same browser and) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 637 Td (origin for the entire demo.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 597 Td (2   Sign up) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 597 Td (Use a practice name, a test email and a unique password of at least) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 583 Td (10 characters. Submit two different passwords to show validation.) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 569 Td (Correct them, then test a duplicate email.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 529 Td (3   Password storage) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 529 Td (Web Crypto derives a 256-bit value using PBKDF2 with SHA-256, a) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 515 Td (random 16-byte salt and 600,000 iterations. The users store holds) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 501 Td (the result and salt instead of the original password.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 461 Td (4   Login) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 461 Td (Try a wrong password, then the correct one. The browser derives the) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 447 Td (value again and compares it with the stored hash. A successful login) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 433 Td (stores the email under reader in sessionStorage.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 393 Td (5   Logout) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 393 Td (Navigate to another page and show the account name. Logout removes) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 379 Td (the reader entry. The account remains in IndexedDB.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 339 Td (6   Contact) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 339 Td (Send a sample suggestion and show the new row in messages. The page) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 325 Td (records it on that device only.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 285 Td (7   Explain limits) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 285 Td (This is a frontend classroom demo. Local users can inspect and) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 271 Td (modify browser data. There is no server-side access control, account) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 257 Td (recovery or cross-device sync. Use test details only.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 217 Td (8   Submit) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 217 Td (Keep the source HTML, CSS, JavaScript and clean database.json) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 203 Td (together. Browser data is separate. Clearing site storage removes) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 189 Td (local accounts and messages.) Tj ET
+endstream
 endobj
 15 0 obj
-<<
-/Contents 23 0 R /MediaBox [ 0 0 595 842 ] /Parent 18 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 16 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [188 607 560 622] /Border [0 0 0] /A << /S /URI /URI (https://www.leagueoflegends.com/en-us/) >> >> << /Type /Annot /Subtype /Link /Rect [188 513 560 528] /Border [0 0 0] /A << /S /URI /URI (https://www.counter-strike.net/cs2) >> >> << /Type /Annot /Subtype /Link /Rect [188 419 560 434] /Border [0 0 0] /A << /S /URI /URI (https://www.mobilelegends.com/) >> >> << /Type /Annot /Subtype /Link /Rect [188 325 560 340] /Border [0 0 0] /A << /S /URI /URI (https://www.dota2.com/home) >> >> << /Type /Annot /Subtype /Link /Rect [188 217 560 232] /Border [0 0 0] /A << /S /URI /URI (https://playvalorant.com/en-us/) >> >> << /Type /Annot /Subtype /Link /Rect [188 177 560 192] /Border [0 0 0] /A << /S /URI /URI (https://escharts.com/news/top-esports-games-2025) >> >>] >>
 endobj
 16 0 obj
-<<
-/PageMode /UseNone /Pages 18 0 R /Type /Catalog
->>
-endobj
-17 0 obj
-<<
-/Author (anonymous) /CreationDate (D:20261227202209+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261227202209+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Split Five | Website and database guide) /Trapped /False
->>
-endobj
-18 0 obj
-<<
-/Count 5 /Kids [ 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R ] /Type /Pages
->>
-endobj
-19 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1365
->>
+<< /Length 3187 >>
 stream
-Gau0C9lK&M&A@7.bc,7l2(_G+-1*9+:1:q0[VIaIl%PF:M-3Ca81KW9q=,KjU\6=gU'2AQY\;_N]Qs*:^7jKDS+`IW%<.TLr0@EW+l*508I4Pb<p9eXQ@9N#J9WdYn4NX)`.+cGU;<f@%:G;LE*`U'_u@OWM$!PUP/L[gpd"ac,#7?3pcrO8,9Zt&"7O\N:(TeZH'$VHo6`_,JF08Z3ec>]isNPO]`VVB=5.l/JtLu`1;1?3gofSE5Lqco?QacKoRgE]'>aDl,bi2<5tKuo6Up%?&"1QUp>VJBf<&"A6c!N?cdjCKimD:n/;06WGkD.W7)=.h?D$$-WVMH9bSrPG2mBkrVsB+b8'r)Y3/-rP`paaV$[Y-*08`,u;Qs9CbQ"*J1)cJVbZW4+4NU>Ur:iK!dsnJ`9hlk?D']VGg1lkbC,I[rNRDEN7*X[nn,iaU)MFdnCNB?`AgT#7XBsUQ.de)%P4kO_CVG\'d.#Q8#g#Uk,p+Cr0pQO5cEa_tK5>gC;-OJqd>=C26($(PXt]-\=VRm:\Gd5-`![!4(mZ&%YmU76X4rLFGhDIR-Lf<3n$Fcr7#CNkikc/?ibH)2-$78ZT>'c0BN]m'meMclm$LqGVGsiOb+?VE,>DG,FHI!Ep`;U$;ph+I3(;KZ5/D<m*MF6K,p\X&pF$Gt0X0u)JJ*_V%T]&]-]hf3f<T0#=0o#+ii?;C(\'b<`XFMr3eG_g0=QgS`%p8`hYIA`]],?Ie7kVnN`YdZ-#Fq/_Dp[nRIn;U%g$iOmSRl3dnLcrAC%JA[jd852OkL&[q4FcJiC5p=/btBUbm5U2C9GXq]]%*_f^fsZ.2r*=r4i*UKTe[Dr.]nKY$8^MXnII_+337mCVO4*2W?r]K>g4PnV^q[0<Jg4,HPqR'eZkS_T'Z:K%&q=0*j*O&r:Whqiq#;0@)m:FLeKo_Z]_R,f'TM"EhC\Ku9RE[)%Z7@3&M4_MU03kN53XmR*>O=O?l@;:t\ikuO*8E-#91!1_."3'crHA1O%p^V\2)LK-P4FFlU:J^7rkdSU\Dt+7]^-?9UD\:#lL7t([9C-Z^3Vn51emb9&/WFK;a8)7kXCTs:OA+6sL*-'CaEBI"&[T3.Qrts!0XEGNNHcuD(r_]q@<U\b;g&>Ueo'+&``OOY=K)H#2QI0`ca@o[1M_N=FBuuDVaD!aBs<Y3hOI2V>/!.g;Dp4t<72g2;]Ld\*c>P1fIL,!hK8Yl`k(9%i>uIA[Gg>Im9b]SADY[G1u)&>Ij@M7($'`qRbfQiRG2icG@Cp\*?*#E[%2c]XKW4%GMc@i^iP)XKU+\g7cV>R=pmR%(HWoR)LF082+K(G52r7]R[u0SGM%aCF&!6NquoME">'~>endstream
-endobj
-20 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1705
->>
-stream
-Gatm<gMZ%0&:Ml+9_6WS!`='I/Ke1=WP,Eblu%>e>P+nf-!K:t,./\-YQ)>SMrHi%711e=/4ZQsB+>Hu%$Nr8YJe0,"2K<gf,kVr;Q0;NjA?E;")Ouq-si^m]RVD:i<R"BBpn!0fj8WFFI?Z9PQa6PJu#W#G7cD_o)hk#MR,'l.!6'["#`UU8Rc1?;<hZLrPZUq<j7HkW!<%mqYD*1SfSu^'n"[5Z,&Z?gjq[KpJ9OY"$a[!Y.D6[HeQ8R?af:F02R(NlCF=T'>`9\,bi2<=WX^%%(XRu2WX>W`s5:J:F5*[I5P@GQZ5nU0`*t(Q?Z-1,[4laPDX3TDl8g8G5=.<ak!\!Dl`9g:P#5TEB]/9;iD;)Y9o8Qb2_S5a48:h`G4q8'3HgAPW(h.5Q=pcosfQJ&,lD*JN<PXAP^HiN&@_a,,p/[1fSKLM\8>+;7Nks5mj;o;E1Bu]Y2"Sr"?@:ekiO&rY--t,-de!]^;-P?nWelUc9hR'bK4%;2QgI%MUb%4"bj,St[?liuYLjGEarQ!H'aC4Uk)qO($*e@A"B@'?1bDU7MSM',8ucnQ*18YS_nS!Qisg\#09afnBTqPSTX[S!(@8(./;"[4'j_h@*AIY\_T`J#PV:Xe8%(oS+^h>m&f;BTP^(idoM;.-(cH5l)OI[#F_>,USLs%L[-aoR*)u5[`p]V`uV,[A9&)OYs]X_f+sDm\XXpfuOpRYYbX;g'9?CRQ/Y%dU4j,eC1?s?E>cbs)&C:#p+LpR&fYJ0d[D<>sj77\-`TsF&#3ug?]9%16NFCBK=Uh_D94I<Z0>=0o@/uCO<B$c,hY'i!p7@[gunL2,W9[af&%VMXAb$N,'960Reh@G![NuD=5s<LbaRCLaaaJ]QD`ti`IPi`7_VV_Ea3,7XFCO\jNn8s$=`O(WG'mWAJ_cYoM`#YhAh+ZSA567O\gLi`r4K(oX98')l\e`9[OYH\Vi0X@[SS=C?jS\;"[KgLl\W_h$$I&:56B;5eG43l:BWqC8FWD)SUAS4Loid%t[kF9auBZr0SmURQ6T75NWo&St-,RYe5)Cb,[k9MN#b@<'93lBE(TA;gV)Vu?V;l^hR)7n4-%Z^%_SS/a*1@7d&gs$R?u-*LJFqRtp3-a9qomLD9o`9e%(d:8HK_f<c[40"d64tNpl1H<iq3%Phs-F0KEp@@YmG+-aDDTC0(p6#e<;GQ=b(tLKM1V:SehPK@_$qu(m/t&S%=BdK]4u[Q6,iO:qBRck>@NM4Lj<%FUR6RRU(4^C>0sV^!plS+q@Y*bXqHVo[Co@A=c)h1:E1WB0C,X9c?&^+Kd@;G_fjRqWXqrrf920(7`0"AM\:6e;;Em\@KHTE^C;@"!Zk(eRL;gQ@:,epj8Gj`m%'X!+$eRUD$VB]qL.H.O_f/rWijlCSUSrEQ5FGIQP@'gfkYBh=AIaY\X!_El\[LIj@r9iXYO>YRXlFU0&2[(?fT(aS%Fa*8+BBAr)hO[<i'E%h`WDb][$43b;3+-*qIgZ.glj)!OR?r6@[6_*_G27.mlnqtQ6mlK&gMU[i]ah'``CGqWU!T$`Uo)[Jgp?^-RkV^]e$T\@k?CpT\/38p0d2Z&?:qj0;:>_#GT'J4AUFHm6Aa:-[TPQ3LWpOpY$9sa_'ek4Ak<PGB.etpN9S;`R8rZk+H3cP@+WEeZl!fj!C;'r'=98Aem8obXO^A^#g7drW2;U1E6~>endstream
-endobj
-21 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1694
->>
-stream
-Gatm<gN)%,&:O:Slq?%XA(/*Uo&u"%\s'RoLooE,?6Bjn&Wm1uOHS.tmf>].b)E6XB4-]nM__PMpRJoWU(FNLr[\t^bFHjr,)TjPf+b&I9)1t\j<m5QM5P&W5rcb8\46!N`F#Uh8W-*:;*rqu_fKlsSC[.)Jn\]..%&>tA0+Y\]*IkV[1Q=O=W9pDO#CrA)W;qtRY;pH%D=nh5:<2eh8e9?DJoJVi!l)9FMG=jhW>4BJZ^ZsMp%%?Jj0*]HbFYoq%q32RhO`d?I'sL%ORArR([0RRSKs+O6e!ESlf2pE_VP[KkufF%DmB-bpS<5)F[S0j!76oag#WTFmWb\ili<d_'9e$>i4\Q^]!H>=r*urk/%6Z_X-LEOFf<Zc;JVGA<Y^-],d84h2td^-%/UaHj/0d5?X'0c\LZu-dhW[Q:#*?:P7euqRr[kejIpO;p+)Y[$HSqrntjiBB+u/qo(CK/1.%SW^B#Z<`E$P<Dpdm0iG+/T&Npo>q"*'\-<J]74GbX]L4o&q/B:(LR!8Vlem$]:Rm\TSK`lq2qOA_`.gGPj-Zc6]@DWH=p'[beXYQn%d76(XqU3B0=JqJAKuC1J@"')i/s[8R2_[i'lQZfX8nEWeV*;^'(]r%`;#2T::=?m\D^P+?;h=4hnqr7(Hj6E8=b"`21/6-ijIP\2%r*;Q3*gBN=QBLE70P"Jj1SM5e1O`B2b^T.q0u^#/-NUB8MM72;RH)TAS%BBUpoeS9GlZ=UAVhpCA+qMnTgq"-uY5Y$*ZVf7'*IS]\*GNPM#SQb;W7^T^3I-?s09X=/>JP:<4fV?C++-6#?hX^kpEh_:.n^pPWo<*D[):Zt`lTM.TNC'>heC$W@5=G_^.8o1LGhl*\YG`MMnU+R\^3iRgE]o]*d6aFGlDMi@j9j&%K5sK(S:7QbsTl(gCY+TLD^deKNLV?**9!K&.)oPJ.0Vn](fZF6B?6(TE[B7&:G7=f%;"p]b"o!s,93b!u#Z2GcPoL4#B?OV</Lh+7#,#dDk+Cm#QqZ@u>^qYDdDDArdoV">Ln+P7fS1(3NFl@=QI0B^LmM?1DY[_CR*@KJA_h-hE(W#[M-nYI'SSggP=>V^jYpbj"/aF:q[PX<EE(7)5=HCU=jR,Tr0o\0)K5W[1b^/9KXU`Gk%B"6R<8-L.=I;>9V#RpbYZcH](bLVj6:(8Yilh_Ug<&X)'tlSM;n$YFB\HR5'DYC-o?CH9jBlloDc,1,M'\Nr+iS**Ro7G<nt(f2qU8/6R7H[8b:eW^*`+"NLm@l+bB=+:WlBT-c+S5[C"n+5.s#PL&Yi(oF3+u!_j/e@gBBm2't7VKi#`b6e2U0=H<Kj;[*1"$Sk)=[A]1#:SJ"5T#6Hial#PCA%nZSQ<:b/^elSi[kPMrOETj366]8^$9n/TWLPX\;onnJ%.W,4jXUhl&O;SZhXi=.d>J.ebc0p&'oa1(CFM?[5)^g&s#P,T5?YQPob[S(ioO#.0tkdTB+&cG^W;sceWsY$F%)U28,F8@'l,aYJ6<Ml@\S$e%doVe)+3VI)R'<0Y(PGJ0TS`5geT!2;*$<I=ESWWX8h)H*=e,Wm`h>6,$jc10[#V("nMZ42H_3-ns"T841;LXXUP;_i>:,@59>fi>LQ,uc)e%_,%6CL/Mqc/2d;'*Q!(6Nj2]^A^u2m\6o-d'lNXt?"efDB`NHa3VOUE\"miM^rr~>endstream
-endobj
-22 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1299
->>
-stream
-Gau1.?Z5Kn'ZTV=.?66!g8ZX@q#f\e(JrPo8G$a(l+1/h`"9+DbT*OFDnff&PY/!R9lc*u+X2B\0BYG]-NngE&bDUG!:pUgG6CG:fa^R67?FVoc)s0Y*)*(D4F`4npdp&__I(F`<J-W58-j2Jj)kZ!#.s1OD\D>"n<0am-38?WIj&-+1]ef<BS9]"2=N`5iIk-sqEAFIr%o=O!+>E*>%V`_r%5l@T[1DH3o;Kp'Rk_S/=XmsRhY:_Q](KKaSpkZ>-E`)pps"*F=8"rhXjI_8Mi>g=ik(Cl\[1s"]]Y;>P;c.cVJqON:@ZOKM:kk#Y?u^5Ekntlt`aH2B#p&KaUEfbA@"Lh2tn-7qXhE)M&u[>1a'5ngDll;\[73l1dIFN$nRe<3h7)`V+ca9E$g5,e5K*FAerKYa/tM_N)Ac4NrN/?_jVd@>=K_Ah@D:.L*P:F#]acS_LBg`.ZYj+]4J)Q)P1o.iJVWaD$?:<m1YO4KU6,Y/OacdT(U__):#M+!:?@h$+Wh9ONqI7Cn6L+!>:hl8_Elkqf"LZk^1MSu)2Gg+@i?H'5h;ncZ/_"LKVNi9d54-bu6.H.-DsJ.`DTTo5gWT?sUm>IlBa4`cL(ep)*-?QFb$h(r`K!oV/)\2sk#WTraQg+G%0[SS]in!G',\?AuQ'tRm'4tCZWR1'puI%`]#U2>1^DbVRd=1;'I>:-a^h=-QF8E4QOXlWcbZ^"`Y/+UKVMMn>8Z%HBP86'!%_Ln+F)3gN%M=-[)i1arSkrihC@*(KgR,m@.Z+Z6s9.`?`_SbD]k(Y7DmH3(:>RUgI<>Oq\<T8PJVG$JH[,s]+VJY-S"hhHDX\j^*=ckd8<@?0u$Hl4T2<k7?rUh@F<PWHCl[u@iOrp2ZL'b+C'<abXSi&F&O:![]%IP2Y[^]VU;2$j2'=)QO*A?2aO($g*>BU`s#6V:Vho&CdXeVIbT[l2[)ht"EYS9G[=HSr5.UWqu:,cbV<\>::q6j4J";<+FMUC,a=ci8N2Z8+JYd;=Xg&oOoNp#&aElI\ka5535fJ[m.]lA4+d`n'iN-dMHU;E1N!ja'irf1jj*Ts@a=7(cun6^*kk6XPKq>o;K]bQeO`isZnf\nFDGVb,lZoWCONoGh3>Of/?Z95FpRD#6EWt/b7Xr)&F'i`u9BM=TGf`c/4aU`!I)Mmu9[HVE^*k*HGI:.CWBK;?sa,F"P7I^\[0S?5Ac>i=Pe/ACd=F"qFB,0cCOr7>>m#Z@8@Y0qbkrL\_2Xh(c[h6Ql?e,WI/C&K`U;KiH`Gbf-qAJuK_]<"\%9_!qMu~>endstream
-endobj
-23 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1812
->>
-stream
-Gatm<gN)%,&:O:Slr,9'*L[[bc!)/<WELTf/LHnMj96kR#r)Uf!%;'$hh-i'[H$MY1U(IBM^#E=05($\$d.uhr9nr%FBR#1qgs\+<GO(=foW3[c)\0%*tK^9&S:bPJ)J!Wb_EW#DpBULSJ3B0Ag9Ds,L's$l7AEhmYA+$1bWJDap-fj4Q(&bW$o<<1)iV#\6_Q_jclWf:=YA2>[1MFdHZ%gW9F3>lPq"f?(l3.bLN>Udnb)Y[X*;rFu?0.?PZ`7QW3pVlBOFCNo9S@''N`/*+mZ49hpFQDt9cl;TK=#/Z2@E+2#$0LM$?504n^I?s"*V]FW/ZS<TqCjkd?,r>LX-NFs4\Y@rBmW"u!i-*fGOLIZF]#WD8$ah]uK_gF3[,":U,4<=H7#KDsPADoe'?E[QVq>W]br+kGQfoq-cK@R'34qE,oY)18T<6$9kg$jc5CNjVb^N&-+45R)?kO^:ZZW4+rBDpXU4JYD(/j-EKQWu>i)u?E-\>6NG\KS"3*'eU8!7%u_/Klrp#)r>`(SHJDmP5$S]&q"C8[;2'68f$#)bX2KC;VU7AL;CpU7m8tQF/;M+7*$".^L!A9eCqta0/Hlg[`s=/*]3"=f-%Zb:MVdDoe?X2st#.bI#?JWCPMC7#("jY]L,gqint)<c-k^IWd$E[C1F'ED[,k=cQSRAsuM:=#4QaJUn;7bLrJ60F6-&\C/`ta^k%hlLsCbA?>&)$(I_?7RrK)Xt#M=.r*cf@pq*kK1A;\aLa-1mik:m:B]q7#2H^)Fpf)s/^J0A4?%K,$73##-DLoD3HSu/7BZK5J4VMZF_7[*pt5oh$"B>rQ8Q-NDjb]$*IK/=6_dh9XjYa;HUs'13:XN2)RY+P&4;.RpolTfCXlhudqL9TP2hZ>Bmki9htEd]^;'IBde@BAX5B8\noHQYgCVoC!!+o;^c?C5Zd&`D5<)R+cpL`1D\T1+L042Q4TuhH['hC'`bnXu$]@.9DNSj)SCLitYT47nCAG"?O/5<(S-<K!\a?eHQ.^uIje(c>WO6@I8H9&ZER@?U$H#DjlKDASYN"du4/h$4iCrtaN$FA"4*[qaY^FL/GF^M+3??PBRCiVHs#(N(@#@paR;RUVbra3IP-4-m';!UK(X3PY<dT4M<SM$3TjU:Eo(7&)H0im<6dftj(S?m"C!n".E!,dLN?tsAVG5nHO%*@ZDnYoON@%ap'L0elYCD'Fn4duTK]!n_$F(&XW('CB67X;*I%#JAM)[9e,4D>=QZ4ne*]dAq%FFL'C,1(Ob=U>>:.6XCToU$/59s]T@=G?/%\HF`1+4@PN\`?6[Btr_)j^u=YO<OqC7)@Og$&:X@lNQ$K"$`;TYdAp<KI'a3&T,.M]Ccm!IK8CJ/$2jL9EIi?kI&VTl>Djn97tf7tAbV%GY]gP'*,?@Ol%<UD`C8P8JfW$%#ZS/Wpgb+S+LG(5a*OfNsEAomO4:Oi\XFFYS)E&cH3D6><b9D&DNAj?q[GOMP7TV8X,Dp,'nqQ5B1c\2B_`hp@t&BF<6^J`bn>h]&J%nOSJMT>YI,dU4&<.Go!43NIMeie+=j=s.uqDO--b*XV>$COrh*c:mOs1uPhmheOBD*Yk;W:lmCI)W6f\I'1/2AZ`hn[sfSfPkShsTb"%)(Fb(_>]R:;\Z7NH-KTs\1"]o-2nWY'9%sF`&qFQC@@cJ_]iIgb.M#2$^#+ZpF>Rq4RQiDn.5G8Kl<i)gj@Sk`:TdHYCH#9J`=5CmI_$+(ikJN-Z*`Z+3QJ)k4,s7F^g7l8NA9l9as/LIMTDn'Ccs6V/CtA(Qi\o%Vq^%,I6.65UtBCB~>endstream
+0.05 0.08 0.13 rg 0 701 595 141 re f
+0.73 0.98 0.29 rg BT /F1 11 Tf 36 801 Td (///   SPLIT FIVE      /      06   /   CONTENT AND SOURCES) Tj ET
+1 1 1 rg BT /F1 28 Tf 36 744 Td (Game guide index) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 36 26 Td (SEMESTER PROJECT     /     HTML    CSS    JAVASCRIPT) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 515 26 Td (06 / 06) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 665 Td (01    714.4M hours) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 665 Td (League of Legends / league.html. A dragon fight can start a minute) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 651 Td (before the dragon appears. Watch which team gets to the river first.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 611 Td (Official game page) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 611 Td (https://www.leagueoflegends.com/en-us/) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 571 Td (02    569.1M hours) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 571 Td (Counter-Strike 2 / cs2.html. Sometimes the smartest move in a tense) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 557 Td (final minute is to walk away with your rifle.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 517 Td (Official game page) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 517 Td (https://www.counter-strike.net/cs2) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 477 Td (03    398.8M hours) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 477 Td (Mobile Legends: Bang Bang / mobile.html. On a compact map, one quick) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 463 Td (trip from the middle lane can turn a close duel into an ambush.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 423 Td (Official game page) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 423 Td (https://www.mobilelegends.com/) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 383 Td (04    320.7M hours) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 383 Td (Dota 2 / dota.html. A fallen hero can return in seconds. The real) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 369 Td (question is whether they saved enough gold to do it.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 329 Td (Official game page) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 329 Td (https://www.dota2.com/home) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 289 Td (05    319.9M hours) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 289 Td (Valorant / valorant.html. A smoke cloud blocks a doorway. A flash) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 275 Td (bursts above it. By the time it clears, the attackers are already) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 261 Td (inside.) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 221 Td (Official game page) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 221 Td (https://playvalorant.com/en-us/) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 181 Td (Ranking source) Tj ET
+0.08 0.32 0.65 rg BT /F0 10.4 Tf 188 181 Td (https://escharts.com/news/top-esports-games-2025) Tj ET
+0 0.36 0.34 rg BT /F1 10 Tf 36 141 Td (Reading the chart) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 141 Td (M means million hours. The Counter-Strike ranking is represented by) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 127 Td (CS2. Its bar is about 79.66% of the leader because 569.1 divided by) Tj ET
+0.09 0.15 0.24 rg BT /F0 10.4 Tf 188 113 Td (714.4 is about 0.7966.) Tj ET
+endstream
 endobj
 xref
-0 24
+0 17
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000491 00000 n 
-0000000657 00000 n 
-0000000819 00000 n 
-0000000977 00000 n 
-0000001140 00000 n 
-0000001320 00000 n 
-0000001507 00000 n 
-0000001758 00000 n 
-0000001954 00000 n 
-0000002150 00000 n 
-0000002346 00000 n 
-0000002542 00000 n 
-0000002612 00000 n 
-0000002905 00000 n 
-0000002994 00000 n 
-0000004451 00000 n 
-0000006248 00000 n 
-0000008034 00000 n 
-0000009425 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000148 00000 n 
+0000000218 00000 n 
+0000000293 00000 n 
+0000000735 00000 n 
+0000003598 00000 n 
+0000003745 00000 n 
+0000007113 00000 n 
+0000007261 00000 n 
+0000010468 00000 n 
+0000010617 00000 n 
+0000013937 00000 n 
+0000014086 00000 n 
+0000017385 00000 n 
+0000018334 00000 n 
 trailer
-<<
-/ID 
-[<3cb85dae608be7155a012bd823511be6><3cb85dae608be7155a012bd823511be6>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 17 0 R
-/Root 16 0 R
-/Size 24
->>
+<< /Size 17 /Root 1 0 R >>
 startxref
-11329
+21573
 %%EOF

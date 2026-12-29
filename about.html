@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>About | Split Five</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="games.js"></script>
+    <script defer src="database.js"></script>
+    <script defer src="site.js"></script>
+</head>
+
+<body data-page="about" style="--accent: #bbfa49">
+
+    <header>
+        <a class="brand" href="index.html"><b>///</b> SPLIT FIVE</a>
+
+        <nav aria-label="Main navigation">
+            <a data-page="index" href="index.html">Home</a>
+            <a data-page="about" href="about.html">About</a>
+            <a data-page="services" href="services.html">Our Services</a>
+            <a data-page="blogs" href="blogs.html">Blogs</a>
+            <a data-page="contact" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="account"><a data-page="login" href="login.html">Login</a>
+            <a data-page="signup" href="signup.html">Sign up</a></div>
+    </header>
+
+    <main>
+<section class="panel">
+    <small>Split Five &nbsp; / &nbsp; About</small>
+
+    <h1>About</h1>
+
+    <p>Split Five is a student-built esports blog for fans watching their first tournament.</p>
+
+    <h2>How we rank games</h2>
+    <p>We use the total time viewers spent watching tournaments in 2025, in millions of hours. A long series adds more hours than a short one with the same audience. That makes this ranking different from peak viewer counts.</p>
+    <h2>How to read a guide</h2>
+    <p>Start with the win condition. Then choose one role to follow. Our last section gives you a specific play to look for when you watch a match.</p>
+    <a class="button" href="blogs.html">Browse the guides &rarr;</a>
+    <h2>Project database</h2>
+    <p>IndexedDB stores games, demo accounts and contact messages in this browser. The export contains only game details.</p>
+    <button id="export" class="button">Export games as JSON</button>
+</section>
+    </main>
+
+    <footer>
+        <span>2025 tournament watch time in millions of hours</span>
+
+        <a href="https://escharts.com/news/top-esports-games-2025">
+            Source &middot; Esports Charts &nearr;
+        </a>
+        <div class="social">
+            <a href="https://www.youtube.com/@lolesports" aria-label="LoL Esports on YouTube" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="4"/><path fill="#111" d="M10 8v8l6-4z"/></svg>
+                YouTube
+            </a>
+
+            <a href="https://www.twitch.tv/valorant" aria-label="Valorant on Twitch" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M3 1h20v14l-6 5h-5l-4 4v-4H1V6zm3 2v14h4v3l3-3h4l4-4V3zm5 4h2v6h-2zm5 0h2v6h-2z" fill-rule="evenodd"/></svg>
+                Twitch
+            </a>
+
+            <a href="https://www.instagram.com/lolesports/" aria-label="LoL Esports on Instagram" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r="1"/></svg>
+                Instagram
+            </a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

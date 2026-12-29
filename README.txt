@@ -1,15 +1,31 @@
-Split Five | 3D edition
+SPLIT FIVE | HTML, CSS and JavaScript semester project
 
-Extract the entire ZIP before opening index.html for the offline site.
-Click a card for its guide or Official website for the publisher's page.
+Open this extracted folder in VS Code. Use Live Server on index.html.
+Keep the same browser and localhost address for every page. No Java, Python,
+package manager or database server is required. HTTPS static hosting also works.
 
-For live database mode install Python 3.9+ and double-click Start.bat.
-Alternatively run python server.py in this folder.
-Open http://127.0.0.1:8080 and keep that window running.
-Press Ctrl+C in the terminal to stop.
+12 HTML pages
+Home, About, Our Services, Blogs, Contact, Login, Sign up and five game guides.
+All share a logo, navbar, social links and SVG icons. Try searching Blogs.
 
-Edit layout.html, home.html, card.html and guide.html for page structure.
-Edit style.css for the theme and motion.js for the 3D effects.
-The games table in arena.db stores the content and official links.
-Restart server.py to regenerate the six offline pages after edits.
-Changes made directly to generated pages are overwritten on startup.
+Database
+database.json contains the clean data for submission. games.js supplies the
+same game records on first load. database.js creates SplitFiveSemester in
+IndexedDB with games (rank), users (email) and messages (auto ID).
+In Chrome DevTools choose Application > IndexedDB > SplitFiveSemester.
+Refresh the database view after adding data. About exports the public games.
+Articles are pre-rendered in HTML. Editing IndexedDB does not rewrite pages.
+
+Demo
+Create a practice account with a unique test password of at least 10 characters.
+Try a duplicate email and mismatched password, then log in. Check the name
+in the header on another page. Log out and test an incorrect password.
+Send a sample Contact message and inspect messages in IndexedDB.
+
+This is client-side demonstration logic, not production authentication.
+No real personal details or reused passwords. Accounts and messages are local
+to the browser and site. Clearing browser storage removes them. No emails
+are sent. No data syncs between visitors. The session uses sessionStorage.
+
+Live website: https://legendary-tanuki-ee9118.netlify.app/
+Source: https://github.com/aalijahriaz-lgtm/split-five-esports

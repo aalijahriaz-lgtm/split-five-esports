@@ -261,3 +261,107 @@ blockquote {
         font-size: 12px;
     }
 }
+
+header nav, .account, .social, .social a {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    border: none;
+    padding: 0;
+}
+
+.social a {
+    gap: 6px;
+}
+
+.social svg {
+    width: 21px;
+    fill: currentColor;
+}
+
+[aria-current], .account a:last-child {
+    color: var(--accent);
+}
+
+.panel {
+    max-width: 820px;
+    margin: 64px auto;
+}
+
+.panel h1 {
+    font-size: clamp(38px, 6vw, 78px);
+}
+
+.panel h2 {
+    font-size: 32px;
+    margin-top: 36px;
+}
+
+form.box {
+    max-width: 560px;
+    padding: 26px;
+    margin-top: 28px;
+    background: #131820;
+    border: 1px solid #323949;
+    border-radius: 18px;
+}
+
+label, input, textarea {
+    display: block;
+    width: 100%;
+}
+
+label {
+    margin-bottom: 18px;
+}
+
+input, textarea {
+    background: #090b10;
+    border: 1px solid #515b6f;
+    margin-top: 9px;
+    border-radius: 8px;
+    padding: 14px;
+    color: white;
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    color: var(--accent);
+    background: transparent;
+    border: none;
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.notice {
+    color: var(--accent);
+}
+
+@media(max-width: 800px) {
+    header nav {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 13px;
+    }
+
+    .panel {
+        margin: 36px auto;
+    }
+}
+
+[hidden] { display: none !important; }
+
+.account { overflow-wrap: anywhere; }
+
+#notice, #count { color: var(--accent); }
+
+button:disabled { opacity: .6; cursor: wait; }
+
+.panel a:not(.button) { color: var(--accent); }
